@@ -107,14 +107,4 @@ I enjoy working at the intersection of **Frontend, AI, and Product Engineering**
 <img src="https://github.com/user-attachments/assets/800c7807-298d-415f-8081-e7d5d982555c" />
 
 ---
-
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
-
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
-
 </div>

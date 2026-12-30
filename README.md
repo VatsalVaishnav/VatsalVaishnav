@@ -6,14 +6,14 @@
   <b>Building scalable web apps • Integrating AI into real products • Performance-focused frontend</b>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://www.linkedin.com/in/vatsal-vaishnav-76246b23b/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:vatsalvaishnav0503@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" />
   </a>
-</p>
+</p> -->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
@@ -97,7 +97,7 @@ I enjoy working at the intersection of **Frontend, AI, and Product Engineering**
 
 - 💼 Open to **Frontend / Full-Stack / AI-focused roles**
 - 🚀 Interested in **startups, SaaS & product teams**
-- 📬 Email: **vatsalvaishnav0503@gmail.com**
+<!-- - 📬 Email: **vatsalvaishnav0503@gmail.com** -->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
